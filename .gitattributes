@@ -1,0 +1,8 @@
+# Keep text files LF on every platform so diffs stay clean.
+* text=auto eol=lf
+*.jl text eol=lf
+*.toml text eol=lf
+*.md text eol=lf
+*.pdf binary
+*.png binary
+*.jld2 binary

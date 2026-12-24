@@ -1,0 +1,51 @@
+cff-version: 1.2.0
+message: >-
+  If you use this software, please cite the paper below.
+type: software
+title: PartiallyObservableSDDP.jl
+abstract: >-
+  Companion code for the paper "Stochastic Differential Dynamic Programming
+  for Trajectory Optimization Under Partial Observability", implementing its
+  method, PO-SDDP. It plans trajectories of nonlinear stochastic systems in
+  belief space with an augmented Lagrangian differential dynamic programming
+  solver under chance constraints, and evaluates the resulting policy by
+  closed-loop Monte Carlo simulation with an extended Kalman filter in the
+  loop. The examples are low-thrust spacecraft transfers and the light-dark
+  problem.
+authors:
+  - family-names: Fujiwara
+    given-names: Masahiro
+version: 0.2.0
+license: MIT
+repository-code: https://github.com/jaxa/PartiallyObservableSDDP.jl
+keywords:
+  - PO-SDDP
+  - trajectory optimization
+  - differential dynamic programming
+  - partial observability
+  - belief space planning
+  - chance constraints
+  - spacecraft guidance
+  - Julia
+preferred-citation:
+  type: article
+  title: >-
+    Stochastic Differential Dynamic Programming for Trajectory Optimization
+    Under Partial Observability
+  authors:
+    - family-names: Fujiwara
+      given-names: Masahiro
+    - family-names: Ozaki
+      given-names: Naoya
+  journal: Journal of Guidance, Control, and Dynamics
+  status: in-press
+  year: 2026
+  doi: 10.2514/1.G010208
+  url: https://doi.org/10.2514/1.G010208
+  identifiers:
+    - type: doi
+      value: 10.48550/arXiv.2605.07529
+      description: DOI of the arXiv preprint
+    - type: other
+      value: "arXiv:2605.07529"
+      description: arXiv identifier

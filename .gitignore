@@ -1,0 +1,15 @@
+.vscode
+.vscode/*
+.DS_Store
+
+results/
+deps/
+
+*.jld2
+*.pdf
+*.gif
+Manifest.toml
+# The examples environment pins the package versions used for the reference values.
+!/examples/Manifest.toml
+tmp_*
+backup/
